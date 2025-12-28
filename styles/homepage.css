@@ -1,0 +1,361 @@
+/* ====================================
+   HOMEPAGE SPECIFIC STYLES
+   ==================================== */
+
+/* Hero with Image */
+.hero--with-image {
+    position: relative;
+    background: none;
+}
+
+.hero--with-image::before {
+    display: none;
+}
+
+.hero__image-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+}
+
+.hero__image-bg::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, rgba(10, 26, 47, 0.85) 0%, rgba(10, 26, 47, 0.7) 50%, rgba(10, 26, 47, 0.5) 100%);
+    z-index: 1;
+}
+
+.hero__image-bg img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.hero--with-image .hero__overlay {
+    z-index: 1;
+    background: radial-gradient(ellipse at left, rgba(0, 168, 232, 0.1), transparent 70%);
+}
+
+.hero--with-image .hero__container {
+    justify-content: flex-start;
+    align-items: flex-start;
+    z-index: 2;
+    padding-top: var(--space-2xl);
+    margin-left: 0;
+    padding-left: var(--container-padding);
+}
+
+.hero--with-image .hero__content {
+    text-align: left;
+    max-width: 550px;
+    margin: 0;
+    padding-left: 0;
+    padding-right: var(--space-2xl);
+}
+
+.hero--with-image .hero__title {
+    font-size: 2.75rem;
+    line-height: 1.2;
+}
+
+.hero--with-image .hero__badge {
+    margin-left: 0;
+}
+
+.hero--with-image .hero__ctas {
+    justify-content: flex-start;
+}
+
+/* Home Services */
+.home-services {
+    padding: var(--space-3xl) 0;
+    background: var(--color-bg-light);
+}
+
+.home-services__grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-lg);
+}
+
+.home-service-card {
+    display: block;
+    background: var(--color-white);
+    border-radius: var(--radius-xl);
+    overflow: hidden;
+    box-shadow: var(--shadow-md);
+    transition: var(--transition-base);
+}
+
+.home-service-card:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--shadow-xl);
+}
+
+.home-service-card__image {
+    height: 200px;
+    overflow: hidden;
+}
+
+.home-service-card__image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: var(--transition-base);
+}
+
+.home-service-card:hover .home-service-card__image img {
+    transform: scale(1.05);
+}
+
+.home-service-card__content {
+    padding: var(--space-lg);
+}
+
+.home-service-card__content h3 {
+    margin-bottom: var(--space-xs);
+    font-size: 1.25rem;
+}
+
+.home-service-card__content p {
+    color: var(--color-text-light);
+    margin-bottom: var(--space-sm);
+}
+
+.home-service-card__link {
+    color: var(--color-secondary);
+    font-weight: 600;
+}
+
+/* Home About */
+.home-about {
+    padding: var(--space-3xl) 0;
+}
+
+.home-about__grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-3xl);
+    align-items: center;
+}
+
+.home-about__image {
+    border-radius: var(--radius-xl);
+    overflow: hidden;
+    box-shadow: var(--shadow-xl);
+}
+
+.home-about__image img {
+    width: 100%;
+    height: auto;
+}
+
+.home-about__content p {
+    color: var(--color-text-light);
+    font-size: 1.125rem;
+    margin-bottom: var(--space-lg);
+}
+
+.home-about__stats {
+    display: flex;
+    gap: var(--space-lg);
+    margin-bottom: var(--space-lg);
+}
+
+.home-stat {
+    text-align: center;
+}
+
+.home-stat__number {
+    display: block;
+    font-family: var(--font-heading);
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--color-secondary);
+}
+
+.home-stat__label {
+    font-size: 0.75rem;
+    color: var(--color-text-light);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Home Why */
+.home-why {
+    padding: var(--space-3xl) 0;
+    background: var(--color-bg-light);
+}
+
+.home-why__grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--space-lg);
+}
+
+.home-why-card {
+    background: var(--color-white);
+    padding: var(--space-lg);
+    border-radius: var(--radius-lg);
+    text-align: center;
+    box-shadow: var(--shadow-sm);
+    transition: var(--transition-base);
+}
+
+.home-why-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-md);
+}
+
+.home-why-card__icon {
+    font-size: 2.5rem;
+    display: block;
+    margin-bottom: var(--space-sm);
+}
+
+.home-why-card h3 {
+    font-size: 0.9375rem;
+    color: var(--color-text);
+}
+
+/* Home CTA */
+.home-cta {
+    padding: var(--space-3xl) 0;
+}
+
+.home-cta__box {
+    background: linear-gradient(135deg, var(--color-primary), var(--color-bg-dark));
+    padding: var(--space-3xl);
+    border-radius: var(--radius-xl);
+    text-align: center;
+}
+
+.home-cta__box h2 {
+    color: var(--color-white);
+    margin-bottom: var(--space-sm);
+}
+
+.home-cta__box p {
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 1.125rem;
+    margin-bottom: var(--space-lg);
+}
+
+.home-cta__buttons {
+    display: flex;
+    justify-content: center;
+    gap: var(--space-md);
+    flex-wrap: wrap;
+}
+
+.home-cta .btn-outline-dark {
+    background: transparent;
+    color: var(--color-white);
+    border: 2px solid rgba(255, 255, 255, 0.5);
+}
+
+.home-cta .btn-outline-dark:hover {
+    background: var(--color-white);
+    color: var(--color-primary);
+    border-color: var(--color-white);
+}
+
+/* Homepage Responsive */
+@media (max-width: 1024px) {
+    .hero__image-bg {
+        width: 40%;
+        opacity: 0.6;
+    }
+
+    .home-services__grid {
+        grid-template-columns: 1fr;
+        max-width: 500px;
+        margin: 0 auto;
+    }
+
+    .home-about__grid {
+        grid-template-columns: 1fr;
+    }
+
+    .home-why__grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .hero__image-bg {
+        display: none;
+    }
+
+    .home-about__stats {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .home-why__grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* SVG Icons Styling */
+.btn__icon {
+    width: 20px;
+    height: 20px;
+    flex-shrink: 0;
+}
+
+.btn-lg .btn__icon {
+    width: 22px;
+    height: 22px;
+}
+
+/* Logo Icon */
+.logo__icon {
+    width: 28px;
+    height: 28px;
+    color: var(--color-secondary);
+}
+
+/* Footer Icons */
+.footer__icon {
+    width: 16px;
+    height: 16px;
+    vertical-align: middle;
+    margin-right: 0.5rem;
+    color: var(--color-secondary);
+}
+
+/* Why Card Icons */
+.why-card__icon svg,
+.home-why-card__icon svg {
+    width: 2.5rem;
+    height: 2.5rem;
+    color: var(--color-secondary);
+}
+
+/* Service Item Icons */
+.service-item__icon svg {
+    width: 1.5rem;
+    height: 1.5rem;
+    color: var(--color-secondary);
+}
+
+/* Water Service Card Icons */
+.water-service-card__icon svg {
+    width: 3rem;
+    height: 3rem;
+    color: var(--color-secondary);
+}
+
+/* Contact Info Card Icons */
+.contact-info-card__icon svg {
+    width: 1.5rem;
+    height: 1.5rem;
+    color: var(--color-secondary);
+}
